@@ -29,14 +29,11 @@ Proyek ini merupakan simulasi sistem pemantauan suhu dan kelembapan berbasis Ard
 3. Nilai suhu dan kelembapan ditampilkan pada OLED  
 4. Data juga ditampilkan pada Serial Monitor secara langsung  
 
-## Tautan repositori
-https://github.com/Aldy0125/Design-of-a-Real-Time-Temperature-and-Humidity-Pemantauan-System-Using-DHT-Sensor-and-OLED-Display
+## Berkas dan pemeriksaan hasil
 
-## Struktur Proyek
-temp-humidity-monitor/
-- code.ino  
-- preview.png  
-- README.md  
+Buka [program Arduino](code.ino) dan lihat [diagram rangkaian](diagram.png). Saat simulasi berjalan, bandingkan nilai pada layar OLED dengan keluaran Serial Monitor untuk waktu pengukuran yang sama.
+
+[Repositori proyek](https://github.com/Aldy0125/Design-of-a-Real-Time-Temperature-and-Humidity-Monitoring-System-Using-DHT-Sensor-and-OLED-Display)
 
 ## Pengembangan Selanjutnya
 - Integrasi dengan platform IoT (Blynk / Thingspeak)  
